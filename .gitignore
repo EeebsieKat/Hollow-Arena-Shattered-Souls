@@ -1,0 +1,22 @@
+# Godot generated files
+.godot/
+.import/
+.export/
+*.translation
+
+# Mono / C#
+.mono/
+data_*/
+*.csproj
+*.sln
+
+# Logs & temp
+*.log
+*.tmp
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+/android/

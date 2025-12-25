@@ -1,0 +1,86 @@
+[gd_scene load_steps=4 format=3 uid="uid://da0lccyfvancy"]
+
+[ext_resource type="Script" uid="uid://v7r3atrw20ey" path="res://UIUX/hud.gd" id="1_32w6p"]
+[ext_resource type="Texture2D" uid="uid://s3rte52umkjv" path="res://UIUX/male_hero-design.png" id="2_6niii"]
+[ext_resource type="Texture2D" uid="uid://dusvjts34og2y" path="res://Characters/Sprites/PlayerNametag.png" id="2_j50u0"]
+
+[node name="HUD" type="CanvasLayer"]
+scale = Vector2(2, 2)
+transform = Transform2D(2, 0, 0, 2, 0, 0)
+script = ExtResource("1_32w6p")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(114, 494.00006)
+scale = Vector2(2, 2)
+texture = ExtResource("2_j50u0")
+
+[node name="P1" type="Label" parent="."]
+offset_left = 91.499985
+offset_top = 487.99994
+offset_right = 153.5
+offset_bottom = 510.99994
+scale = Vector2(0.7, 0.7)
+theme_override_colors/font_color = Color(0.7940532, 0.66931427, 1, 1)
+text = "Player 1"
+
+[node name="StockBar" type="TextureRect" parent="."]
+offset_left = 60.0
+offset_top = 439.5
+offset_right = 100.0
+offset_bottom = 479.5
+scale = Vector2(2, 2)
+stretch_mode = 3
+
+[node name="CharacterPortrait" type="TextureRect" parent="."]
+offset_left = -60.0
+offset_top = 347.5
+offset_right = 68.0
+offset_bottom = 475.5
+scale = Vector2(2, 2)
+texture = ExtResource("2_6niii")
+metadata/_edit_use_anchors_ = true
+
+[node name="DamageLabel" type="Label" parent="."]
+offset_left = 86.0
+offset_top = 447.5
+offset_right = 126.0
+offset_bottom = 470.5
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(278, 494)
+scale = Vector2(2, 2)
+texture = ExtResource("2_j50u0")
+
+[node name="P2" type="Label" parent="."]
+offset_left = 255.0
+offset_top = 487.99994
+offset_right = 317.0
+offset_bottom = 510.99994
+scale = Vector2(0.7, 0.7)
+theme_override_colors/font_color = Color(0.33540946, 0.9999998, 0.59937125, 1)
+text = "Player 2"
+
+[node name="StockBar2" type="TextureRect" parent="."]
+offset_left = 224.0
+offset_top = 439.5
+offset_right = 264.0
+offset_bottom = 479.5
+scale = Vector2(2, 2)
+stretch_mode = 3
+
+[node name="CharacterPortrait2" type="TextureRect" parent="."]
+offset_left = 104.0
+offset_top = 347.5
+offset_right = 232.0
+offset_bottom = 475.5
+scale = Vector2(2, 2)
+texture = ExtResource("2_6niii")
+metadata/_edit_use_anchors_ = true
+
+[node name="DamageLabel2" type="Label" parent="."]
+offset_left = 250.0
+offset_top = 447.5
+offset_right = 290.0
+offset_bottom = 470.5
+theme_override_colors/font_color = Color(0, 0, 0, 1)

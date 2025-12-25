@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://8rlpfxcyp3l3"]
+
+[ext_resource type="Script" uid="uid://dm663mt3lxhqv" path="res://out_screen.gd" id="1_s82c8"]
+[ext_resource type="Texture2D" uid="uid://d3t4olvpgbfdd" path="res://UIUX/OUT.png" id="2_8ihte"]
+[ext_resource type="Texture2D" uid="uid://bnd24qasfj2bv" path="res://UIUX/Player1.png" id="3_erskc"]
+
+[node name="OUTScreen" type="CanvasLayer"]
+script = ExtResource("1_s82c8")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="OUT" type="Sprite2D" parent="Root"]
+texture = ExtResource("2_8ihte")
+
+[node name="Player1" type="Sprite2D" parent="Root"]
+texture = ExtResource("3_erskc")
