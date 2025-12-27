@@ -1,7 +1,7 @@
 [gd_scene load_steps=40 format=3 uid="uid://dn7krmlpyihpu"]
 
 [ext_resource type="Texture2D" uid="uid://0a572lyxaloq" path="res://Characters/Sprites/male_hero.png" id="1_em4em"]
-[ext_resource type="Script" uid="uid://b84bgay31jlvp" path="res://Characters/Scenes/player_controller.gd" id="1_yp11x"]
+[ext_resource type="Script" uid="uid://ccvaj7l7hllfi" path="res://Characters/Scenes/player_controller_BACKUP.gd" id="1_q80cr"]
 [ext_resource type="Texture2D" uid="uid://ctydodhog330f" path="res://Characters/Sprites/Shield.png" id="3_87p1b"]
 [ext_resource type="Texture2D" uid="uid://dusvjts34og2y" path="res://Characters/Sprites/PlayerNametag.png" id="4_q80cr"]
 
@@ -1235,6 +1235,24 @@ tracks/7/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_jug1q"]
+resource_name = "Hurt_Air"
+length = 0.8
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.20000002, 0.39999998, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [207, 208, 209, 210]
 }
 
 [sub_resource type="Animation" id="Animation_em4em"]
@@ -3037,24 +3055,6 @@ tracks/7/keys = {
 "values": [Vector2(1, 1)]
 }
 
-[sub_resource type="Animation" id="Animation_jug1q"]
-resource_name = "Hurt_Air"
-length = 0.8
-loop_mode = 1
-step = 0.1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Visuals/Sprite2D:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.20000002, 0.39999998, 0.6),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
-"update": 1,
-"values": [207, 208, 209, 210]
-}
-
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_87p1b"]
 _data = {
 &"Attack_X_1": SubResource("Animation_r2p7l"),
@@ -3098,7 +3098,7 @@ size = Vector2(28, 27)
 [node name="Player" type="CharacterBody2D" groups=["player_1"]]
 collision_mask = 248
 safe_margin = 0.15
-script = ExtResource("1_yp11x")
+script = ExtResource("1_q80cr")
 
 [node name="Visuals" type="Node2D" parent="."]
 scale = Vector2(-1, 1)
